@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1 Minute ASMR - Instant Calm, Just 60 Seconds!</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Reset and Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #f0f8ff; /* Alice Blue - very light, calming blue */
+            color: #333;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Header/Navigation Styling */
+        header {
+            background-color: #a4c3b2; /* Soft, calming green */
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        nav ul {
+            list-style: none;
+            padding-top: 15px;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #d8e6e7; /* Lighter shade on hover */
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #e0f2f7 0%, #ffffff 100%); /* Subtle gradient */
+            border-radius: 10px;
+            margin-bottom: 50px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .hero h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.8em;
+            color: #4CAF50; /* A pleasant green */
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.3em;
+            color: #555;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #66bb6a; /* Vibrant green */
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #4CAF50; /* Slightly darker on hover */
+            transform: translateY(-2px);
+        }
+
+        /* Video Gallery Section */
+        .video-gallery {
+            padding: 50px 0;
+        }
+
+        .video-gallery h2 {
+            font-family: 'Montserrat', sans-serif;
+            text-align: center;
+            font-size: 2.5em;
+            color: #a4c3b2;
+            margin-bottom: 40px;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .video-item {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            overflow: hidden; /* Ensures rounded corners apply to iframe */
+            transition: transform 0.3s ease;
+        }
+
+        .video-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .video-item h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.3em;
+            padding: 15px;
+            color: #333;
+            text-align: center;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Contact Section */
+        .contact {
+            text-align: center;
+            padding: 60px 0;
+            background-color: #d8e6e7; /* Soft light gray/blue */
+            border-radius: 10px;
+            margin-top: 50px;
+        }
+
+        .contact h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5em;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 0 15px;
+            color: #4CAF50;
+            font-size: 2.5em; /* Icon size */
+            transition: color 0.3s ease, transform 0.2s ease;
+            text-decoration: none; /* In case you use text instead of icons */
+        }
+
+        .social-links a:hover {
+            color: #66bb6a;
+            transform: translateY(-3px);
+        }
+
+        /* Footer Styling */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+            background-color: #a4c3b2;
+            color: #fff;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>1 MINUTE ASMR</h1>
+        <p>Your Fast Track to Relaxation</p>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="home" class="hero">
+            <h2>Instant Calm, Just 60 Seconds!</h2>
+            <p>Welcome to the ultimate destination for quick and effective ASMR. Our curated 1Minute videos are designed to melt away stress and bring you instant tingles, anytime, anywhere.</p>
+            <a href="https://www.youtube.com/channel/UC03bE9WLd9K19j576AzONYQ" class="cta-button">Watch Our Videos Now!</a>
+        </section>
+
+        <section id="videos" class="video-gallery">
+            <h2>Our Latest 1 Minute Tingles</h2>
+            <div class="video-grid">
+                
+                <div class="video-item">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/your_video_id_1" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <h3>Gentle Tapping & Whispers</h3>
+                </div>
+
+                <div class="video-item">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/your_video_id_2" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <h3>Crinkly Sounds for Sleep</h3>
+                </div>
+
+                <div class="video-item">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/your_video_id_3" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <h3>Soft Brushing & Visual Triggers</h3>
+                </div>
+
+                <div class="video-item">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/your_video_id_4" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <h3>Kinetic Sand Delight</h3>
+                </div>
+
+            </div>
+            <p style="text-align: center; margin-top: 40px; font-size: 1.1em;">
+                Find more of our videos on our <a href="https://www.facebook.com/profile.php?id=100091400697882" target="_blank" style="color: #4CAF50; text-decoration: none; font-weight: 600;">Facebook Page</a>!
+            </p>
+        </section>
+    </div>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Connect With Us!</h2>
+            <p>Follow us on social media for your daily dose of 1Minute ASMR and stay updated with new releases.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=100091400697882" target="_blank">
+                    <img src="https://img.icons8.com/ios-filled/50/4CAF50/facebook-new.png" alt="Facebook">
+                </a>
+                <a href="https://www.youtube.com/your_channel_name" target="_blank">
+                     <img src="https://img.icons8.com/ios-filled/50/4CAF50/youtube-play--v1.png" alt="YouTube">
+                </a>
+                </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 1 Minute ASMR. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
